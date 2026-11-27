@@ -1,0 +1,13 @@
+{
+  "go.testFlags": ["-v", "-count=1"],
+  "go.lintTool": "staticcheck",
+  "[go]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+  "files.exclude": {
+    "**/bin": true
+  }
+}

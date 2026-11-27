@@ -1,0 +1,27 @@
+# binários
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# cobertura e profiles
+*.out
+coverage.html
+*.pprof
+
+# ambiente
+.env
+.env.*
+!.env.exemplo
+
+# editores / SO
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# para esconder as soluções no repositório público, descomente:
+# _solucoes/
